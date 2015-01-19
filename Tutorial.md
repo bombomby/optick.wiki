@@ -21,7 +21,7 @@ while(true)
 ```
 * Copy **ProfilerCore.dll** and **EasyHook32.dll** to your working directory
 
-## Step 3: Launch
+## Step 3: First Launch
 Launch your Game  
 Launch Brofiler.exe  
 Click Start Button ![](http://brofiler.com/tutorial/start.jpg)  
