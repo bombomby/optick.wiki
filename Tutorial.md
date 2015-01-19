@@ -11,11 +11,15 @@ Download and unzip archive with precompiled libraries:
 * Add recently unpacked directory to **Project Properties -> C/C++ -> Additional Include Directories**
 * Add **ProfilerCore.lib** to **Project Properties -> Linker -> Input -> Additional Dependencies**
 * Find your Main Loop and insert include and PROFILER_FRAME macros:
+```c++
+#include "Profiler.h"
 
-`#include "Profiler.h"  
-...  
-while(true)  
-{ PROFILER_FRAME  
-   ...  
-}`
+while(true)
+{ PROFILER_FRAME
+  ...
+}
+```
 
+## Step 3: Test
+Launch Brofiler.exe
+Click Start Button ![](http://brofiler.com/tutorial/start.jpg), then after a while click Stop Button ![](http://brofiler.com/tutorial/stop.jpg).
