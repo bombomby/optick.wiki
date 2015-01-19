@@ -22,8 +22,8 @@ while(true)
 * Copy **ProfilerCore.dll** and **EasyHook32.dll** to your working directory
 
 ## Step 3: Launch
-Launch your Game.  
-Launch Brofiler.exe.  
-Click Start Button ![](http://brofiler.com/tutorial/start.jpg).  
+Launch your Game  
+Launch Brofiler.exe  
+Click Start Button ![](http://brofiler.com/tutorial/start.jpg)  
 ![](http://brofiler.com/tutorial/progress.png)  
-When you are ready click Stop Button ![](http://brofiler.com/tutorial/stop.jpg).
+When you are ready click Stop Button ![](http://brofiler.com/tutorial/stop.jpg)
