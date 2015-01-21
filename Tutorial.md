@@ -52,3 +52,4 @@ void Engine::UpdateLogic()
   
 }
 ```
+[[http://brofiler.com/tutorial/counters.png|width=900px]]
