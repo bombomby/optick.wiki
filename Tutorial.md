@@ -22,16 +22,16 @@ while(true)
 * Copy **ProfilerCore.dll** and **EasyHook32.dll** to your working directory
 
 ## Step 3: First Launch
-Launch your Game  
-Launch Brofiler.exe  
-Click Start Button ![](http://brofiler.com/tutorial/start.jpg)  
+Launch your Game.  
+Launch Brofiler.exe.  
+Click Start Button ![](http://brofiler.com/tutorial/start.jpg).  
 ![](http://brofiler.com/tutorial/progress.png)  
-When you are ready click Stop Button ![](http://brofiler.com/tutorial/stop.jpg)  
-If your see a picture similar to this one - everything is OK, move to the next step
+When you are ready click Stop Button ![](http://brofiler.com/tutorial/stop.jpg).  
+If your see a picture similar to this one - everything is OK, move to the next step.
 ![](http://brofiler.com/tutorial/first_run.png)  
 
 ## Step 4: Instrumentation Profiler
-Add some profiling counters to your code
+Add some profiling counters to your code.
 ```c++
 #include "Profiler.h"
 
@@ -42,7 +42,7 @@ void Engine::UpdateInput()
 }
 ```
 
-Add some profiling categories to your code (colorized counters)
+Add some profiling categories to your code (colorized counters).
 ```c++
 #include "Profiler.h"
 
@@ -53,3 +53,11 @@ void Engine::UpdateLogic()
 }
 ```
 [[http://brofiler.com/tutorial/counters.png]]
+
+## Step 5: Sampling Profiler
+Check suspect functions in the table.  
+[[http://brofiler.com/tutorial/sampling_checked.png]]  
+From now these functions are marked for sampling.  
+All the code inside the scope of these functions will be sampled during next run.
+Click Start Button to start new profiling run, press Stop Button to get results.  
+[[http://brofiler.com/tutorial/sampling.png]]
