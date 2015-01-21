@@ -60,4 +60,11 @@ Check suspect functions in the table.
 From now these functions are marked for sampling.  
 All the code inside the scope of these functions will be sampled during next run.  
 Click Start Button to start new profiling run, press Stop Button to get results.  
-[[http://brofiler.com/tutorial/sampling.png]]
+Click [[http://brofiler.com/tutorial/clear_sampling.png]] to clear all sampling scopes.[[http://brofiler.com/tutorial/sampling.png]]
+
+## Step 6: Hooking Profiler
+Open any Sampling Frame.  
+Click a checkbox in the table with sampling results to inject profiler counter inside this function.  
+[[http://brofiler.com/tutorial/hooking_checked.png]]  
+Get another profining run.  
+[[http://brofiler.com/tutorial/hooking.png]]
