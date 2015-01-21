@@ -69,6 +69,11 @@ Get another profining run.
 Click [[http://brofiler.com/tutorial/hooking_icon.png]] to remove all injected counters.  
 [[http://brofiler.com/tutorial/hooking.png]]
 
+## Step 7: Source View
+Double click on any row in the table will open Source View window.
+[[http://brofiler.com/tutorial/source.png]]
+
 ## Step 7: Save and Load
 Click [[http://brofiler.com/tutorial/save_icon.png]] to save *.prof file with active session.  
-Drag and Drop any *.prof file on time line to load it.
+Drag and Drop any *.prof file on the timeline to load it.
+
