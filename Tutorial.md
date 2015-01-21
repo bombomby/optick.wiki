@@ -63,8 +63,8 @@ Click Start Button to start new profiling run, press Stop Button to get results.
 Click [[http://brofiler.com/tutorial/clear_sampling.png]] to clear all sampling scopes.[[http://brofiler.com/tutorial/sampling.png]]
 
 ## Step 6: Hooking Profiler
-Open any Sampling Frame.  
-Click a checkbox in the table with sampling results to inject profiler counter inside this function.  
+Open any Sampling Frame. Click a checkbox in the table with sampling results to inject profiler counter inside this function.  
 [[http://brofiler.com/tutorial/hooking_checked.png]]  
 Get another profining run.  
+Click [[http://brofiler.com/tutorial/hooking_icon.png|height=20px]] to remove all injected counters.  
 [[http://brofiler.com/tutorial/hooking.png]]
