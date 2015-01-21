@@ -66,5 +66,9 @@ Click [[http://brofiler.com/tutorial/clear_sampling.png]] to clear all sampling 
 Open any Sampling Frame. Click a checkbox in the table with sampling results to inject profiler counter inside this function.  
 [[http://brofiler.com/tutorial/hooking_checked.png]]  
 Get another profining run.  
-Click [[http://brofiler.com/tutorial/hooking_icon.png|height=20px]] to remove all injected counters.  
+Click [[http://brofiler.com/tutorial/hooking_icon.png]] to remove all injected counters.  
 [[http://brofiler.com/tutorial/hooking.png]]
+
+## Step 7: Save and Load
+Click [[http://brofiler.com/tutorial/save_icon.png]] to save *.prof file with active session.
+Drag and Drop any *.prof file on time line to load it.
