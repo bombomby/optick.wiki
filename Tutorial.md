@@ -58,6 +58,6 @@ void Engine::UpdateLogic()
 Check suspect functions in the table.  
 [[http://brofiler.com/tutorial/sampling_checked.png]]  
 From now these functions are marked for sampling.  
-All the code inside the scope of these functions will be sampled during next run.
+All the code inside the scope of these functions will be sampled during next run.  
 Click Start Button to start new profiling run, press Stop Button to get results.  
 [[http://brofiler.com/tutorial/sampling.png]]
