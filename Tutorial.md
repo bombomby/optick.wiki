@@ -26,4 +26,29 @@ Launch your Game
 Launch Brofiler.exe  
 Click Start Button ![](http://brofiler.com/tutorial/start.jpg)  
 ![](http://brofiler.com/tutorial/progress.png)  
-When you are ready click Stop Button ![](http://brofiler.com/tutorial/stop.jpg)
+When you are ready click Stop Button ![](http://brofiler.com/tutorial/stop.jpg)  
+If your see a picture similar to this one - everything is OK, move to the next step
+![](http://brofiler.com/tutorial/first_run.png)  
+
+## Step 4: Instrumentation Profiler
+Add some profiling counters to your code
+```c++
+#include "Profiler.h"
+
+//Just add PROFILE macros at the beginning of the function
+void Engine::UpdateInput()
+{ PROFILE
+
+}
+```
+
+Add some profiling categories to your code (colorized counters)
+```c++
+#include "Profiler.h"
+
+//There is a lot of predefined standard colors
+void Engine::UpdateLogic()
+{ PROFILER_CATEGORY( "UpdateLogic", Profiler::Color::Orchid )
+  
+}
+```
