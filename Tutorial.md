@@ -70,5 +70,5 @@ Click [[http://brofiler.com/tutorial/hooking_icon.png]] to remove all injected c
 [[http://brofiler.com/tutorial/hooking.png]]
 
 ## Step 7: Save and Load
-Click [[http://brofiler.com/tutorial/save_icon.png]] to save *.prof file with active session.
+Click [[http://brofiler.com/tutorial/save_icon.png]] to save *.prof file with active session.  
 Drag and Drop any *.prof file on time line to load it.
