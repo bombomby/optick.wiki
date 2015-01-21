@@ -1,4 +1,4 @@
-[Step 1: Download]([[step-4-instrumentation-profiler]])
+[Step 1: Download]([[Tutorial#step-4-instrumentation-profiler]])
 
 ## Step 1: Download
 Download and unzip archive with precompiled libraries:
@@ -78,4 +78,3 @@ Double click on any row in the table will open Source View window.
 ## Step 7: Save and Load
 Click [[http://brofiler.com/tutorial/save_icon.png]] to save *.prof file with active session.  
 Drag and Drop any *.prof file on the timeline to load it.
-
