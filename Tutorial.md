@@ -1,12 +1,3 @@
-[Step 1: Download](#step-1-download)  
-[Step 2: Integration](#step-2-integration)  
-[Step 3: First Launch](#step-3-first-launch)  
-[Step 4: Instrumentation Profiler](#step-4-instrumentation-profiler)  
-[Step 5: Sampling Profiler](#step-5-sampling-profiler)  
-[Step 6: Hooking Profiler](#step-6-hooking-profiler)  
-[Step 7: Source View](#step-7-source-view)  
-[Step 8: Save and Load](#step-8-save-and-load)  
-
 ## Step 1: Download
 Download and unzip archive with precompiled libraries:
 * Brofiler.exe (GUI for visualizing results)
