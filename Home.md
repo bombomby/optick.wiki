@@ -15,7 +15,7 @@ Download and unzip archive with precompiled libraries:
 #include "Profiler.h"
 
 while(true)
-{ PROFILER_FRAME("MainThread")
+{ PROFILER_FRAME("YourThreadName")
   ...
 }
 ```
