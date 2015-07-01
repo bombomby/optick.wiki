@@ -2,10 +2,10 @@
 Download and unzip archive with precompiled libraries:
 * Brofiler.exe (GUI for visualizing results)
 * Profiler.h (Header to include)
-* ProfilerCore.lib (Library to link)
-* ProfilerCore.dll (DLL with implementation)
-* EasyHook32.dll ([EasyHook](http://easyhook.codeplex.com/))
-* ProfilerTest.exe (Small console application to test profiler)
+* ProfilerCore64.lib (Library to link)
+* ProfilerCore64.dll (DLL with implementation)
+* EasyHook64.dll ([EasyHook](http://easyhook.codeplex.com/))
+* ProfilerTest64.exe (Small console application to test profiler)
 
 ## Step 2: Integration
 * Add recently unpacked directory to **Project Properties -> C/C++ -> Additional Include Directories**
@@ -19,7 +19,7 @@ while(true)
   ...
 }
 ```
-* Copy **ProfilerCore.dll** and **EasyHook32.dll** to your working directory
+* Copy **ProfilerCore64.dll** and **EasyHook64.dll** to your working directory
 
 ## Step 3: First Launch
 Launch your Game.  
