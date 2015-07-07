@@ -1,7 +1,7 @@
 ## Step 1: Download
 Download and unzip archive with precompiled libraries:
 * Brofiler.exe (GUI for visualizing results)
-* Profiler.h (Header to include)
+* Brofiler.h (Header to include)
 * ProfilerCore64.lib (Library to link)
 * ProfilerCore64.dll (DLL with implementation)
 * EasyHook64.dll ([EasyHook](http://easyhook.codeplex.com/))
@@ -12,7 +12,7 @@ Download and unzip archive with precompiled libraries:
 * Add **ProfilerCore.lib** to **Project Properties -> Linker -> Input -> Additional Dependencies**
 * Find Main Loop of your Game and insert **BROFILER_FRAME** macros:
 ```c++
-#include "Profiler.h"
+#include "Brofiler.h"
 
 while(true)
 { BROFILER_FRAME("YourThreadName")
@@ -33,7 +33,7 @@ If your see a picture similar to this one - everything is OK, move to the next s
 ## Step 4: Instrumentation Mode
 Add some profiling counters to your code.
 ```c++
-#include "Profiler.h"
+#include "Brofiler.h"
 
 //Just add BROFILE macros at the beginning of a function
 void Engine::UpdateInput()
@@ -44,7 +44,7 @@ void Engine::UpdateInput()
 
 Add some profiling categories to your code (colorized counters).
 ```c++
-#include "Profiler.h"
+#include "Brofiler.h"
 
 //There is a lot of predefined standard colors
 void Engine::UpdateLogic()
