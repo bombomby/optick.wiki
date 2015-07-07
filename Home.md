@@ -10,12 +10,12 @@ Download and unzip archive with precompiled libraries:
 ## Step 2: Integration
 * Add recently unpacked directory to **Project Properties -> C/C++ -> Additional Include Directories**
 * Add **ProfilerCore.lib** to **Project Properties -> Linker -> Input -> Additional Dependencies**
-* Find Main Loop of your Game and insert **PROFILER_FRAME** macros:
+* Find Main Loop of your Game and insert **BROFILER_FRAME** macros:
 ```c++
 #include "Profiler.h"
 
 while(true)
-{ PROFILER_FRAME("YourThreadName")
+{ BROFILER_FRAME("YourThreadName")
   ...
 }
 ```
@@ -35,9 +35,9 @@ Add some profiling counters to your code.
 ```c++
 #include "Profiler.h"
 
-//Just add PROFILE macros at the beginning of a function
+//Just add BROFILE macros at the beginning of a function
 void Engine::UpdateInput()
-{ PROFILE
+{ BROFILE
 
 }
 ```
@@ -48,7 +48,7 @@ Add some profiling categories to your code (colorized counters).
 
 //There is a lot of predefined standard colors
 void Engine::UpdateLogic()
-{ PROFILER_CATEGORY( "UpdateLogic", Profiler::Color::Orchid )
+{ BROFILER_CATEGORY( "UpdateLogic", Profiler::Color::Orchid )
   
 }
 ```
