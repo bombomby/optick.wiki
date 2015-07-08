@@ -71,7 +71,7 @@ Click [[http://brofiler.com/tutorial/hooking_icon.png]] to remove all injected c
 
 ## Step 7: Source View
 Double click on any row in the table will open Source View window.
-[[http://brofiler.com/tutorial/source.png]]
+[[http://brofiler.com/tutorial/source2.png]]
 
 ## Step 8: Save and Load
 Click [[http://brofiler.com/tutorial/save_icon.png]] to save *.prof file with active session.  
