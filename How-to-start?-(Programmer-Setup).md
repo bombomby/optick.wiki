@@ -51,3 +51,10 @@ Once you have a capture - press "Save Capture" button to save it to your hard dr
 You could significantly speed up the development process by passing path to a capture as command line args:\
 [[https://github.com/bombomby/brofiler/blob/gh-pages/images/CommandLineArgs.png]]\
 Brofiler will automatically open specified capture on load.
+
+# WPF Reference
+Brofiler uses MahApps library - feel free to use any controls from there.\
+Documentation is here: https://mahapps.com
+
+Brofiler also has an integrated pack of vector icons based on ModernUIIcons.\
+You could search for all the available icons here: http://modernuiicons.com
