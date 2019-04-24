@@ -7,19 +7,23 @@ https://visualstudio.microsoft.com/vs/express/
 # Repository
 * Create a [Fork](https://help.github.com/articles/fork-a-repo/)
 * Clone a local copy
-` git clone https://github.com/<your_user_name>/optick.git `
-* Submit changes to your local fork
-* Create a new [Pull Request](https://help.github.com/articles/creating-a-pull-request/) from your local branch to the master
-
+` git clone https://github.com/bombomby/optick.git `
+* Create a new [Pull Request](https://help.github.com/articles/creating-a-pull-request/) from your local copy to the master if you want to share any fixes or improvements
 
 # Generate Projects (Windows)
-Run **GenerateProjects.bat** file in the root of the repository to generate project files.\
+Run **generate_projects.bat** file in the root of the repository to generate project files.\
 \
 Alternatively you could generated a solution with selected set of features:\
-**Basic**: tools\Windows\premake5.exe vs2017\
-**Basic+Fibers**: tools\Windows\premake5.exe --Fibers vs2017\
-**Basic+GPU**: tools\Windows\premake5.exe --DX12 --Vulkan vs2017\
-**All**: tools\Windows\premake5.exe --DX12 --Vulkan --Fibers vs2017
+**Basic**: `tools\Windows\premake5.exe vs2017`\
+**Basic+Fibers**: `tools\Windows\premake5.exe --Fibers vs2017`\
+**Basic+GPU**: `tools\Windows\premake5.exe --DX12 --Vulkan vs2017`\
+**All**: `tools\Windows\premake5.exe --DX12 --Vulkan --Fibers vs2017`
+
+# Generate Projects (Linux)
+`./tools/Linux/premake5 gmake && pushd build/gmake/ && make config=release_x64 && popd`
+
+# Generate Projects (MacOS)
+`./tools/MacOS/premake5 gmake && pushd build/gmake/ && make config=release_x64 && popd`
 
 # Open Runtime Solution in Visual Studio
 Optick uses ETW for kernel tracing which requires administrator privileges for the runtime application that you are profiling.\
