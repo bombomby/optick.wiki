@@ -72,6 +72,13 @@ bool OnOptickStateChanged(Optick::State::Type state)
 OPTICK_SET_STATE_CHANGED_CALLBACK(OnOptickStateChanged);
 #endif
 ```
+### ```OPTICK_SET_MEMORY_ALLOCATOR(ALLOCATE_FUNCTION, DEALLOCATE_FUNCTION);```
+A macro for overriding defauult memory allocator.<br/>
+Example:<br/>
+```c++
+OPTICK_SET_MEMORY_ALLOCATOR([](size_t size) -> void* { return operator new(size); }, [](void* p) { operator delete(p); });
+```
+
 ## GPU API
 ### ```OPTICK_GPU_INIT_D3D12(DEVICE, CMD_QUEUES, NUM_CMD_QUEUS);```
 Initializes DirectX12 GPU Profiler. Allocates a heap for 8192 timestamp queries.<br/>
@@ -94,7 +101,7 @@ OPTICK_GPU_CONTEXT(pShadowCommandList);
 OPTICK_GPU_EVENT("DrawShadows");
 for (int j = 0; j < _countof(SampleAssets::Draws); ++j)
 {
-	OPTICK_EVENT("DrawIndexedInstanced");
+	OPTICK_GPU_EVENT("DrawIndexedInstanced");
         ...
 }
 ```
