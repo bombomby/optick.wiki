@@ -76,8 +76,14 @@ OPTICK_SET_STATE_CHANGED_CALLBACK(OnOptickStateChanged);
 A macro for overriding defauult memory allocator.<br/>
 Example:<br/>
 ```c++
-OPTICK_SET_MEMORY_ALLOCATOR([](size_t size) -> void* { return operator new(size); }, [](void* p) { operator delete(p); });
+OPTICK_SET_MEMORY_ALLOCATOR(
+	[](size_t size) -> void* { return operator new(size); }, 
+	[](void* p) { operator delete(p); }, 
+	[]() { /* Do some TLS initialization here if needed */ }
+);
 ```
+### ```OPTICK_SHUTDOWN();```
+Releases all the internal memory.
 
 ## GPU API
 ### ```OPTICK_GPU_INIT_D3D12(DEVICE, CMD_QUEUES, NUM_CMD_QUEUS);```
