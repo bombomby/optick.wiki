@@ -1,9 +1,9 @@
 # Step 0: Download
-Download the latest release version:
+Download the latest release version:<br/>
 https://github.com/bombomby/optick/releases
 
 # Step 1: Source Code
-**Copy** or **Reference** [optick/src](https://github.com/bombomby/optick/tree/master/src) folder to your game.
+**Copy** or **Reference** [optick/src](https://github.com/bombomby/optick/tree/master/src) folder to your game.<br/>
 Add [optick/src](https://github.com/bombomby/optick/tree/master/src) folder to the 'Additional Include' folder.
 > :warning: If your Game uses **dynamic linking** and you are planning to **use Optick from multiple dlls** within the same executable - please make sure that Optick's code is added to the common **Dynamic Library** and this library is compiled with **OPTICK_EXPORT** define (Static Library won't work).<br/>
 > You could also use precompiled **OptickCore.dll** which is packaged with every release:
