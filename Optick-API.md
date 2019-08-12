@@ -125,18 +125,6 @@ This macro should be called just before present.<br/>
 	ThrowIfFailed(m_swapChain->Present(1, 0));
 }
 ```
-### ```OPTICK_APP(APP_NAME);```
-A macro for profiling general purpose application: exporters, tests, converters, etc.<br/>
-```c++
-int main()
-{
-        // Generate an Optick capture for the current scope (whole program)
-        // Saves capture to the currnet working dir: e.g. ConsoleApp(2019-08-11.23-45-17).opt
-        OPTICK_APP("ConsoleApp"); 
-	...
-        return 0;
-}
-```
 
 ## Automation
 ### ```OPTICK_START_CAPTURE();```
@@ -172,5 +160,18 @@ int main() {
              OPTICK_FRAME("MainThread");
              Update();
         }
+}
+```
+
+### ```OPTICK_APP(APP_NAME);```
+A macro for profiling general purpose application: exporters, tests, converters, etc.<br/>
+```c++
+int main()
+{
+        // Generate an Optick capture for the current scope (whole program)
+        // Saves capture to the currnet working dir: e.g. ConsoleApp(2019-08-11.23-45-17).opt
+        OPTICK_APP("ConsoleApp"); 
+	...
+        return 0;
 }
 ```
