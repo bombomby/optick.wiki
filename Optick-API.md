@@ -125,3 +125,52 @@ This macro should be called just before present.<br/>
 	ThrowIfFailed(m_swapChain->Present(1, 0));
 }
 ```
+### ```OPTICK_APP(APP_NAME);```
+A macro for profiling general purpose application: exporters, tests, converters, etc.<br/>
+```c++
+int main()
+{
+        // Generate an Optick capture for the current scope (whole program)
+        // Saves capture to the currnet working dir: e.g. ConsoleApp(2019-08-11.23-45-17).opt
+        OPTICK_APP("ConsoleApp"); 
+	...
+        return 0;
+}
+```
+
+## Automation
+### ```OPTICK_START_CAPTURE();```
+Start a new Optick capture.<br/>
+### ```OPTICK_STOP_CAPTURE();```
+Stop an active Optick capture.<br/>
+### ```OPTICK_SAVE_CAPTURE();```
+Save an active Optick capture.<br/>
+Note:
+* By default `OPTICK_SAVE_CAPTURE();` generates a capture in current working directory: e.g. "capture(2019-08-11.23-45-17).opt"
+* You could override the name of the capture by passing name of the capture with extension: `OPTICK_SAVE_CAPTURE("capture.opt");`
+* You could pass folder name `OPTICK_SAVE_CAPTURE("d:/captures/game");` to generate a capture in this folder: e.g. "d:/captures/game(2019-08-11.23-45-17).opt"
+
+```c++
+bool g_ProfileStartup = true;
+
+int main() {
+        if (g_ProfileStartup) {
+             OPTICK_START_CAPTURE();
+        }
+
+        init();
+
+        if (g_ProfileStartup) {
+             OPTICK_STOP_CAPTURE();
+             // Wait for any dependencies here if needed (e.g. screenshot)
+             ...
+             // Save capture to the current working directory: e.g. "capture(2019-08-11.23-45-17).opt"
+             OPTICK_SAVE_CAPTURE();
+        }
+
+        while (true) {
+             OPTICK_FRAME("MainThread");
+             Update();
+        }
+}
+```
