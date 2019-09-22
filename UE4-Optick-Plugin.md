@@ -20,5 +20,6 @@ You could download the latest version of the plugin [here](https://github.com/bo
 5) Press "Start/Stop Profiling Session" button to start and stop profiling session
 [[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE4_Optick_2.png]]
 
-### A quick video tutorial about how to use Optick GUI
-https://www.youtube.com/watch?v=p57TV5342fo
+### Video Tutorials
+1) Basic GUI Navigation<br/>
+ [![Watch video tutorial on Youtube](https://github.com/bombomby/brofiler/blob/gh-pages/images/VideoThumbnail.jpg)](https://www.youtube.com/watch?v=p57TV5342fo)
