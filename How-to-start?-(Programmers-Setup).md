@@ -11,7 +11,7 @@ https://visualstudio.microsoft.com/vs/express/
 * Create a new [Pull Request](https://help.github.com/articles/creating-a-pull-request/) from your local copy to the master if you want to share any fixes or improvements
 
 # Generate Projects (Windows)
-Run **generate_projects.bat** file in the root of the repository to generate project files.\
+Run **tools/GenerateProjects.bat** file to generate project files.\
 \
 Alternatively you could generated a solution with selected set of features:\
 **Basic**: `tools\Windows\premake5.exe vs2017`\
