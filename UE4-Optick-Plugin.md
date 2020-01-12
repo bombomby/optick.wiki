@@ -9,14 +9,14 @@ Optick provides a seamless integration with Unreal Engine. Specifically designed
 You could install latest version of the plugin here through UE4 Marketplace:
 https://www.unrealengine.com/marketplace/en-US/product/optick-super-lightweight-performance-profiler
 
-Launch UE4Editor.exe
+1) Launch UE4Editor.exe
 > :warning: Optick uses ETW to collect kernel-level event (Sampling, Switch-contexts, CPU cores) which requires Admin Privileges to run. If you need kernel events - you'll need to run UE4Editor.exe(or VisualStudio) as administrator.<br/>
 [[https://github.com/bombomby/brofiler/blob/gh-pages/images/RunAsAdmin.png]]
-3) Enable OptickPlugin: Edit => Plugins => Performance => Optick
+2) Enable OptickPlugin: Edit => Plugins => Performance => Optick
 [[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE4_Optick_0.png]]
-4) Click on the Optick button to open Optick GUI
+3) Click on the Optick button to open Optick GUI
 [[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE4_Optick_1.png]]
-5) Press "Start/Stop Profiling Session" button to start and stop profiling session
+4) Press "Start/Stop Profiling Session" button to start and stop profiling session
 [[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE4_Optick_2.png]]
 
 ### Video Tutorials
