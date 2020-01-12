@@ -6,7 +6,8 @@ Optick provides a seamless integration with Unreal Engine. Specifically designed
 - Syscalls
 - Screenshots
 
-You could download the latest version of the plugin [here](https://github.com/bombomby/optick/releases).
+You could download the latest version of the plugin here:
+https://www.unrealengine.com/marketplace/en-US/product/optick-super-lightweight-performance-profiler
 
 1) Copy the contents of the downloaded zip archive into UE4 plugins folder:<br/>
    C:\Program Files\Epic Games\UE_4.23\Engine\Plugins\Performance\
