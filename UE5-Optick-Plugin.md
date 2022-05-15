@@ -11,14 +11,15 @@ You could install the latest version of the plugin here through UE4 Marketplace:
 https://www.unrealengine.com/marketplace/en-US/product/optick-super-lightweight-performance-profiler
 
 1) Launch UnrealEditor.exe
-> :warning: Optick uses ETW to collect kernel-level events (Sampling, Switch-contexts, CPU cores) which require Admin Privileges to run. If you need kernel events - you'll need to run UE4Editor.exe(or VisualStudio) as administrator.<br/>
+> :warning: Optick uses ETW to collect kernel-level events (Sampling, Switch-contexts, CPU cores) which require Admin Privileges to run. If you need kernel events - you'll need to run UnrealEngine.exe(or VisualStudio) as administrator.<br/>
+[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE5_RunAsAdmin.png]]
 [[https://github.com/bombomby/brofiler/blob/gh-pages/images/RunAsAdmin.png]]
 2) Enable OptickPlugin: Edit => Plugins => Performance => Optick
-[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE4_Optick_0.png]]
-3) Click on the Optick button to open Optick GUI
-[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE4_Optick_1.png]]
+[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE5_Plugins.png]]
+3) Open Optick GUI: Tools => Open Optick Profiler
+[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE5_OpenOptick.png]]
 4) Press "Start/Stop Profiling Session" button to start and stop the profiling session
-[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE4_Optick_2.png]]
+[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE5_OptickGUI.png]]
 
 ### Video Tutorials
 1) Basic GUI Navigation<br/>
