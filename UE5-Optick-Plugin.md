@@ -1,4 +1,4 @@
-Optick provides seamless integration with Unreal Engine. Specifically designed plugin hooks into UE4 integrated profiling system and automatically collects all the events wrapped with `QUICK_SCOPE_CYCLE_COUNTER` macro. This plugin also includes all tools and features coming with Optick: 
+Optick provides seamless integration with Unreal Engine. Specifically designed plugin hooks into UE5 integrated profiling system and automatically collects all the events wrapped with `QUICK_SCOPE_CYCLE_COUNTER` macro. This plugin also includes all tools and features coming with Optick: 
 - Thread Timeline View
 - Sampling
 - Switch-contexts
@@ -7,7 +7,7 @@ Optick provides seamless integration with Unreal Engine. Specifically designed p
 - Syscalls
 - Screenshots
 
-You could install the latest version of the plugin here through UE4 Marketplace:
+You could install the latest version of the plugin here through UE5 Marketplace:
 https://www.unrealengine.com/marketplace/en-US/product/optick-super-lightweight-performance-profiler
 
 1) Launch UnrealEditor.exe
