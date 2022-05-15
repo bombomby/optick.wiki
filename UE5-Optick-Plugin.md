@@ -12,14 +12,14 @@ https://www.unrealengine.com/marketplace/en-US/product/optick-super-lightweight-
 
 1) Launch UnrealEditor.exe
 > :warning: Optick uses ETW to collect kernel-level events (Sampling, Switch-contexts, CPU cores) which require Admin Privileges to run. If you need kernel events - you'll need to run UnrealEngine.exe(or VisualStudio) as administrator.<br/>
-[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE5_RunAsAdmin.png]]
+[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE5_RunAsAdmin.jpg]]
 [[https://github.com/bombomby/brofiler/blob/gh-pages/images/RunAsAdmin.png]]
 2) Enable OptickPlugin: Edit => Plugins => Performance => Optick
-[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE5_Plugins.png]]
+[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE5_Plugins.jpg]]
 3) Open Optick GUI: Tools => Open Optick Profiler
-[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE5_OpenOptick.png]]
+[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE5_OpenOptick.jpg]]
 4) Press "Start/Stop Profiling Session" button to start and stop the profiling session
-[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE5_OptickGUI.png]]
+[[https://github.com/bombomby/brofiler/blob/gh-pages/images/UE5_OptickGUI.jpg]]
 
 ### Video Tutorials
 1) Basic GUI Navigation<br/>
